@@ -83,6 +83,36 @@ body:
       required: true
       
   - type: dropdown
+    id: subscription
+    attributes:
+      label: Subscription Tier
+      description: Which Claude subscription plan are you on? (Check at claude.ai/settings)
+      options:
+        - Free
+        - Pro
+        - Max (5x)
+        - Max (20x)
+        - Team
+        - Enterprise
+        - Not sure
+    validations:
+      required: false
+
+  - type: dropdown
+    id: auth_method
+    attributes:
+      label: Authentication Method
+      description: How did you authenticate Claude Code?
+      options:
+        - Claude.ai (OAuth)
+        - Anthropic API Key
+        - AWS Bedrock
+        - Google Vertex AI
+        - Other / Not sure
+    validations:
+      required: false
+
+  - type: dropdown
     id: model
     attributes:
       label: Claude Model
