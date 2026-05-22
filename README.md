@@ -49,6 +49,23 @@ For more installation options, uninstall steps, and troubleshooting, see the [se
 
 This repository includes several Claude Code plugins that extend functionality with custom commands and agents. See the [plugins directory](./plugins/README.md) for detailed documentation on available plugins.
 
+## Troubleshooting
+
+For common issues and their solutions, see [docs/troubleshooting.md](./docs/troubleshooting.md).
+
+**Subscription not updating after an upgrade?** Log out and log back in to refresh your session:
+
+```bash
+claude logout
+claude login
+```
+
+On Windows, you can also run the provided script:
+
+```powershell
+.\Script\Refresh-ClaudeAuth.ps1
+```
+
 ## Reporting Bugs
 
 We welcome your feedback. Use the `/bug` command to report issues directly within Claude Code, or file a [GitHub issue](https://github.com/anthropics/claude-code/issues).
